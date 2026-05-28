@@ -1,0 +1,22 @@
+{
+  "name": "n1lab",
+  "version": "1.0.0",
+  "description": "N1 Performance LabWhere Science & Innovation Elevate Performance## OverviewN1 Performance Lab is a sports science data engine dedicated to advanced diagnostics and evidence-based performance monitoring. This repository houses the analytics pipeline for elite basketball and volleyball teams, focusing on injury risk mitigation and explosive power development.## Core Analytics PillarsAthlete Monitoring: Longitudinal tracking of GPS workloads (Volume, Intensity, Density).Neuromuscular Profiling: Analysis of Force-Velocity (F-V) and Force-Displacement data.Injury Risk Modeling: Integrating workload ratios to ensure athlete availability.Strategic Reporting: Clean, high-contrast data visualizations for coaches and stakeholders.## Current Projects (April 2026)ProjectOrganizationFocus MetricsTNT TrialTalk N' Text (PBA)GPS Workload & High-Speed RunningNU VolleyballNational UniversityF-V Profiles (Jump Squats, IMTP)Asset ProtectionInternalInjury Risk Modeling for \"Franchise Athletes\"## Tech StackLanguage: R (Primary for statistical modeling).Key Libraries: tidyverse (Data wrangling), ggplot2 (Visualization), patchwork (Layout).Environment: GitHub Codespaces (Cloud-based Lab).## Directory StructurePlaintextn1lab/ ├── data_raw/          # Sensitive athlete data (GITIGNORED) ├── scripts/           # R scripts for F-V and GPS analysis ├── templates/         # Minimalist \"Brutus-style\" report layouts ├── outputs/           # Generated PDF reports and PNG charts └── docs/              # Business Context & Mission Statements ## UsageTo generate a performance report for an NU Volleyball athlete (e.g., Buddin, Ancheta, or Disquitado):Upload the .csv export to data_raw/.Run scripts/generate_fv_report.R.Check outputs/ for the final minimalist visualization.## Mission & VisionMission: To advance the integration of science and innovation in sport, health, and well-being through interdisciplinary research and global collaboration.Vision: To empower athletes and organizations to achieve sustainable performance and long-term resilience.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "count": "node scripts/letter_count.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:43875/git/alidomartin/n1lab"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dictionary-en": "^4.0.0",
+    "nspell": "^2.1.5"
+  }
+}
